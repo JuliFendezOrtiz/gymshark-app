@@ -1,0 +1,124 @@
+{
+  "common": {
+    "continue": "Weiter",
+    "cancel": "Abbrechen",
+    "done": "Fertig",
+    "loading": "Lädt…",
+    "notNow": "Nicht jetzt",
+    "offlineBanner": "Du bist offline. Dein Training wird gespeichert und automatisch synchronisiert."
+  },
+  "tabs": {
+    "train": "Training",
+    "community": "Community",
+    "challenges": "Challenges",
+    "content": "Inhalte",
+    "profile": "Profil"
+  },
+  "onboarding": {
+    "skip": "Vorerst überspringen",
+    "goal": {
+      "title": "Was ist dein Ziel?",
+      "options": {
+        "build_muscle": "Muskeln aufbauen",
+        "lose_fat": "Fett verlieren",
+        "improve_endurance": "Ausdauer verbessern"
+      }
+    },
+    "experience": {
+      "title": "Was ist dein Level?",
+      "options": {
+        "beginner": "Anfänger",
+        "intermediate": "Fortgeschritten",
+        "advanced": "Profi"
+      }
+    },
+    "frequency": {
+      "title": "Wie viele Tage pro Woche?",
+      "option": "{{count}} Tage pro Woche"
+    },
+    "summary": {
+      "title": "Alles bereit",
+      "cta": "Meinen Plan erstellen"
+    }
+  },
+  "train": {
+    "title": "Training",
+    "workout": "Workout",
+    "summary": "Zusammenfassung",
+    "activePlan": "Aktiver Plan",
+    "weeklyProgress": "Wochenfortschritt",
+    "streak": "{{count}} Tage Serie",
+    "todayWorkout": "Heutiges Workout",
+    "startWorkout": "Workout starten",
+    "completedToday": "Heute abgeschlossen",
+    "finishWorkout": "Workout beenden",
+    "restDayTitle": "Ruhetag",
+    "restDayMessage": "Erholung gehört zum Training. Bis morgen!",
+    "estMinutes": "{{minutes}} Min",
+    "exerciseCount": "{{count}} Übungen",
+    "exerciseVideo": "Demo-Video für {{name}}",
+    "setsReps": "{{sets}} Sätze × {{reps}} Wdh.",
+    "rest": "{{seconds}}s Pause",
+    "set": "Satz {{number}}",
+    "logSet": "Eintragen",
+    "weightKg": "Gewicht in kg",
+    "reps": "Wiederholungen",
+    "summaryTitle": "Workout abgeschlossen!",
+    "summarySubtitle": "Tolle Einheit. Dein Fortschritt wurde gespeichert."
+  },
+  "community": {
+    "title": "Community",
+    "post": "Beitrag",
+    "newPost": "Neuer Beitrag",
+    "publish": "Veröffentlichen",
+    "like": "Gefällt mir",
+    "unlike": "Gefällt mir nicht mehr",
+    "postImage": "Beitragsbild",
+    "composerPlaceholder": "Teile deinen Fortschritt…",
+    "emptyTitle": "Noch keine Beiträge",
+    "emptyMessage": "Sei der Erste, der sein Training teilt.",
+    "postNotFound": "Beitrag nicht gefunden"
+  },
+  "challenges": {
+    "title": "Challenges",
+    "detail": "Challenge",
+    "reward": "Belohnung",
+    "joined": "Teilgenommen",
+    "join": "Challenge beitreten",
+    "participants": "{{count}} Teilnehmer",
+    "leaderboard": "Rangliste",
+    "claimReward": "Belohnung einlösen",
+    "rewardUnlocked": "Belohnung freigeschaltet!",
+    "emptyTitle": "Keine Challenges verfügbar",
+    "emptyMessage": "Schau bald wieder für neue Challenges vorbei.",
+    "connection": {
+      "connecting": "Verbinde…",
+      "connected": "Live",
+      "reconnecting": "Verbinde neu…",
+      "polling": "Aktualisierung alle 30s"
+    }
+  },
+  "content": {
+    "title": "Exklusive Inhalte",
+    "detail": "Inhalt",
+    "requiresTier": "Erfordert {{tier}}",
+    "minutes": "{{count}} Min",
+    "lockedHint": "Upgrade deine Mitgliedschaft zum Freischalten",
+    "emptyTitle": "Keine Inhalte verfügbar",
+    "notFound": "Inhalt nicht gefunden",
+    "accessDenied": "Dieser Inhalt erfordert eine höhere Mitgliedschaft",
+    "paywallTitle": "Exklusive Inhalte freischalten",
+    "paywallMessage": "Dieser Inhalt ist mit {{tier}} verfügbar.",
+    "upgrade": "Upgrade auf {{tier}}"
+  },
+  "shop": {
+    "recommendedForYou": "Für dich empfohlen",
+    "spendYourReward": "Belohnung einlösen"
+  },
+  "profile": {
+    "followers": "Follower",
+    "following": "Folgt",
+    "language": "Sprache",
+    "signOut": "Abmelden"
+  }
+}

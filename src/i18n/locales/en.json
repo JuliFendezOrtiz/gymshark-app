@@ -1,0 +1,124 @@
+{
+  "common": {
+    "continue": "Continue",
+    "cancel": "Cancel",
+    "done": "Done",
+    "loading": "Loading…",
+    "notNow": "Not now",
+    "offlineBanner": "You're offline. Your workout is saved and will sync automatically."
+  },
+  "tabs": {
+    "train": "Train",
+    "community": "Community",
+    "challenges": "Challenges",
+    "content": "Content",
+    "profile": "Profile"
+  },
+  "onboarding": {
+    "skip": "Skip for now",
+    "goal": {
+      "title": "What's your goal?",
+      "options": {
+        "build_muscle": "Build muscle",
+        "lose_fat": "Lose fat",
+        "improve_endurance": "Improve endurance"
+      }
+    },
+    "experience": {
+      "title": "What's your level?",
+      "options": {
+        "beginner": "Beginner",
+        "intermediate": "Intermediate",
+        "advanced": "Advanced"
+      }
+    },
+    "frequency": {
+      "title": "How many days a week?",
+      "option": "{{count}} days a week"
+    },
+    "summary": {
+      "title": "You're all set",
+      "cta": "Generate my plan"
+    }
+  },
+  "train": {
+    "title": "Train",
+    "workout": "Workout",
+    "summary": "Summary",
+    "activePlan": "Active plan",
+    "weeklyProgress": "Weekly progress",
+    "streak": "{{count}} day streak",
+    "todayWorkout": "Today's workout",
+    "startWorkout": "Start workout",
+    "completedToday": "Completed today",
+    "finishWorkout": "Finish workout",
+    "restDayTitle": "Rest day",
+    "restDayMessage": "Recovery is part of training. See you tomorrow!",
+    "estMinutes": "{{minutes}} min",
+    "exerciseCount": "{{count}} exercises",
+    "exerciseVideo": "Demo video for {{name}}",
+    "setsReps": "{{sets}} sets × {{reps}} reps",
+    "rest": "{{seconds}}s rest",
+    "set": "Set {{number}}",
+    "logSet": "Log",
+    "weightKg": "Weight in kg",
+    "reps": "Reps",
+    "summaryTitle": "Workout complete!",
+    "summarySubtitle": "Great session. Your progress has been saved."
+  },
+  "community": {
+    "title": "Community",
+    "post": "Post",
+    "newPost": "New post",
+    "publish": "Publish",
+    "like": "Like",
+    "unlike": "Unlike",
+    "postImage": "Post image",
+    "composerPlaceholder": "Share your progress…",
+    "emptyTitle": "No posts yet",
+    "emptyMessage": "Be the first to share your workout.",
+    "postNotFound": "Post not found"
+  },
+  "challenges": {
+    "title": "Challenges",
+    "detail": "Challenge",
+    "reward": "Reward",
+    "joined": "Joined",
+    "join": "Join challenge",
+    "participants": "{{count}} participants",
+    "leaderboard": "Leaderboard",
+    "claimReward": "Claim reward",
+    "rewardUnlocked": "Reward unlocked!",
+    "emptyTitle": "No challenges available",
+    "emptyMessage": "Check back soon for new challenges.",
+    "connection": {
+      "connecting": "Connecting…",
+      "connected": "Live",
+      "reconnecting": "Reconnecting…",
+      "polling": "Updating every 30s"
+    }
+  },
+  "content": {
+    "title": "Exclusive content",
+    "detail": "Content",
+    "requiresTier": "Requires {{tier}}",
+    "minutes": "{{count}} min",
+    "lockedHint": "Upgrade your membership to unlock",
+    "emptyTitle": "No content available",
+    "notFound": "Content not found",
+    "accessDenied": "This content requires a higher membership",
+    "paywallTitle": "Unlock exclusive content",
+    "paywallMessage": "This content is available with {{tier}}.",
+    "upgrade": "Upgrade to {{tier}}"
+  },
+  "shop": {
+    "recommendedForYou": "Recommended for you",
+    "spendYourReward": "Spend your reward"
+  },
+  "profile": {
+    "followers": "Followers",
+    "following": "Following",
+    "language": "Language",
+    "signOut": "Sign out"
+  }
+}

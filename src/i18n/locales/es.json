@@ -1,0 +1,124 @@
+{
+  "common": {
+    "continue": "Continuar",
+    "cancel": "Cancelar",
+    "done": "Hecho",
+    "loading": "Cargando…",
+    "notNow": "Ahora no",
+    "offlineBanner": "Estás sin conexión. Tu entrenamiento se guarda y se sincronizará automáticamente."
+  },
+  "tabs": {
+    "train": "Entrenar",
+    "community": "Comunidad",
+    "challenges": "Retos",
+    "content": "Contenido",
+    "profile": "Perfil"
+  },
+  "onboarding": {
+    "skip": "Omitir por ahora",
+    "goal": {
+      "title": "¿Cuál es tu objetivo?",
+      "options": {
+        "build_muscle": "Ganar músculo",
+        "lose_fat": "Perder grasa",
+        "improve_endurance": "Mejorar resistencia"
+      }
+    },
+    "experience": {
+      "title": "¿Cuál es tu nivel?",
+      "options": {
+        "beginner": "Principiante",
+        "intermediate": "Intermedio",
+        "advanced": "Avanzado"
+      }
+    },
+    "frequency": {
+      "title": "¿Cuántos días a la semana?",
+      "option": "{{count}} días a la semana"
+    },
+    "summary": {
+      "title": "Todo listo",
+      "cta": "Generar mi plan"
+    }
+  },
+  "train": {
+    "title": "Entrenar",
+    "workout": "Entrenamiento",
+    "summary": "Resumen",
+    "activePlan": "Plan activo",
+    "weeklyProgress": "Progreso semanal",
+    "streak": "Racha de {{count}} días",
+    "todayWorkout": "Entrenamiento de hoy",
+    "startWorkout": "Empezar entrenamiento",
+    "completedToday": "Completado hoy",
+    "finishWorkout": "Finalizar entrenamiento",
+    "restDayTitle": "Día de descanso",
+    "restDayMessage": "La recuperación es parte del entrenamiento. ¡Hasta mañana!",
+    "estMinutes": "{{minutes}} min",
+    "exerciseCount": "{{count}} ejercicios",
+    "exerciseVideo": "Vídeo demostrativo de {{name}}",
+    "setsReps": "{{sets}} series × {{reps}} reps",
+    "rest": "{{seconds}}s descanso",
+    "set": "Serie {{number}}",
+    "logSet": "Registrar",
+    "weightKg": "Peso en kg",
+    "reps": "Repeticiones",
+    "summaryTitle": "¡Entrenamiento completado!",
+    "summarySubtitle": "Gran sesión. Tu progreso se ha guardado."
+  },
+  "community": {
+    "title": "Comunidad",
+    "post": "Publicación",
+    "newPost": "Nueva publicación",
+    "publish": "Publicar",
+    "like": "Me gusta",
+    "unlike": "Quitar me gusta",
+    "postImage": "Imagen de la publicación",
+    "composerPlaceholder": "Comparte tu progreso…",
+    "emptyTitle": "Aún no hay publicaciones",
+    "emptyMessage": "Sé el primero en compartir tu entrenamiento.",
+    "postNotFound": "Publicación no encontrada"
+  },
+  "challenges": {
+    "title": "Retos",
+    "detail": "Reto",
+    "reward": "Recompensa",
+    "joined": "Unido",
+    "join": "Unirse al reto",
+    "participants": "{{count}} participantes",
+    "leaderboard": "Clasificación",
+    "claimReward": "Reclamar recompensa",
+    "rewardUnlocked": "¡Recompensa desbloqueada!",
+    "emptyTitle": "No hay retos disponibles",
+    "emptyMessage": "Vuelve pronto para ver nuevos retos.",
+    "connection": {
+      "connecting": "Conectando…",
+      "connected": "En directo",
+      "reconnecting": "Reconectando…",
+      "polling": "Actualizando cada 30s"
+    }
+  },
+  "content": {
+    "title": "Contenido exclusivo",
+    "detail": "Contenido",
+    "requiresTier": "Requiere {{tier}}",
+    "minutes": "{{count}} min",
+    "lockedHint": "Mejora tu membresía para desbloquear",
+    "emptyTitle": "No hay contenido disponible",
+    "notFound": "Contenido no encontrado",
+    "accessDenied": "Este contenido requiere una membresía superior",
+    "paywallTitle": "Desbloquea contenido exclusivo",
+    "paywallMessage": "Este contenido está disponible con {{tier}}.",
+    "upgrade": "Mejorar a {{tier}}"
+  },
+  "shop": {
+    "recommendedForYou": "Recomendado para ti",
+    "spendYourReward": "Gasta tu recompensa"
+  },
+  "profile": {
+    "followers": "Seguidores",
+    "following": "Siguiendo",
+    "language": "Idioma",
+    "signOut": "Cerrar sesión"
+  }
+}
